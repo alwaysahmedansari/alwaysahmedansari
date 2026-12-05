@@ -1,4 +1,4 @@
-# Ahmed Ansari
+# Muhammad Ahmed Ansari 
 
 Author, researcher and editorial writer based in Lahore, Pakistan. Founder of InkVerse Global.
 
